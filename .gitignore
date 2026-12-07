@@ -1,0 +1,8 @@
+# official Nand2Tetris software suite: download from nand2tetris.org/software
+tools/
+
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+Thumbs.db

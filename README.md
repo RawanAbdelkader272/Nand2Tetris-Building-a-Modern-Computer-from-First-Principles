@@ -14,13 +14,7 @@ A complete computer built from scratch — starting from a single NAND gate and 
 ```
 nand2tetris/
 │
-├── tools/                           # Official Nand2Tetris software suite
-│   ├── HardwareSimulator.bat/sh     # Simulate and test HDL chip designs
-│   ├── CPUEmulator.bat/sh           # Run Hack machine-language programs
-│   ├── VMEmulator.bat/sh            # Run VM bytecode files
-│   ├── Assembler.bat/sh             # Translate .asm → .hack binary
-│   ├── JackCompiler.bat/sh          # Compile Jack source code
-│   └── OS/                         # Jack OS source files
+├── tools/                           # Not included: the official Nand2Tetris software suite (see below)
 │
 ├── Hack_Hardware_Platform/          # Hardware projects (Weeks 1–5)
 │   ├── Week1_Boolean_Logic/         # Elementary logic gates from NAND
@@ -116,7 +110,7 @@ The software stack is implemented in **Python**. Each project produces a tool th
 
 ## Running the Projects
 
-All tools are in the `tools/` directory. On macOS/Linux use the `.sh` scripts; on Windows use `.bat`.
+The official tools are not included in this repository. Download the Nand2Tetris Software Suite from [nand2tetris.org/software](https://www.nand2tetris.org/software) and unzip it into `tools/`. On macOS/Linux use the `.sh` scripts; on Windows use `.bat`.
 
 ```bash
 # Test a hardware chip
